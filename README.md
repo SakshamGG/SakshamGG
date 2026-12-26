@@ -43,6 +43,7 @@ I enjoy exploring different layers of technology — from low-level systems and 
 
 - 🎹 Piano, music & the occasional cover.
 - 🎬 Motion design, video editing & visual storytelling.
+- 🎮 Gaming — occasionally touching grass is optional.
 - 🌀 Falling into random technical rabbit holes.
 - ☕ Probably thinking about the next project.
 
