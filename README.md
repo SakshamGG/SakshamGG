@@ -1,4 +1,4 @@
-# Saksham Garg 
+# Hi, I'm Saksham Garg 
 
 **Building things, chasing ideas, and occasionally breaking both.**
 
