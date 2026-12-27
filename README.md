@@ -1,4 +1,4 @@
-# Saksham Garg 👋
+# Saksham Garg 
 
 **Building things, chasing ideas, and occasionally breaking both.**
 
